@@ -2,7 +2,7 @@ def gran(x,y):
     if x>y:
         return x
     else:
-        return y5
+        return y
 #Programa principal
 a = int(input("Intro un número: "))
 b = int(input("Intro el segon número: "))
